@@ -1,0 +1,40 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31919.166
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Game", "Game\Game.csproj", "{E513C84F-47C9-4283-B303-A27FED7F7A54}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Game.Infrastructure", "Game.Infrastructure\Game.Infrastructure.csproj", "{4E87D216-9241-40C9-AA5E-2285B37AE9AA}"
+	ProjectSection(ProjectDependencies) = postProject
+		{F23490E2-F4FB-439D-A588-05077EEE10D6} = {F23490E2-F4FB-439D-A588-05077EEE10D6}
+	EndProjectSection
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Game.RepositoryInterfaces", "Game.RepositoryInterfaces\Game.RepositoryInterfaces.csproj", "{F23490E2-F4FB-439D-A588-05077EEE10D6}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{E513C84F-47C9-4283-B303-A27FED7F7A54}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E513C84F-47C9-4283-B303-A27FED7F7A54}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E513C84F-47C9-4283-B303-A27FED7F7A54}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E513C84F-47C9-4283-B303-A27FED7F7A54}.Release|Any CPU.Build.0 = Release|Any CPU
+		{4E87D216-9241-40C9-AA5E-2285B37AE9AA}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4E87D216-9241-40C9-AA5E-2285B37AE9AA}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4E87D216-9241-40C9-AA5E-2285B37AE9AA}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4E87D216-9241-40C9-AA5E-2285B37AE9AA}.Release|Any CPU.Build.0 = Release|Any CPU
+		{F23490E2-F4FB-439D-A588-05077EEE10D6}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F23490E2-F4FB-439D-A588-05077EEE10D6}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F23490E2-F4FB-439D-A588-05077EEE10D6}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F23490E2-F4FB-439D-A588-05077EEE10D6}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {852CEEE0-ED57-4CD1-8CE5-C3F65182FD9A}
+	EndGlobalSection
+EndGlobal

@@ -1,0 +1,15 @@
+C:\Users\Serhii_Kashchishyn\source\repos\Game\Game.Infrastructure\bin\Debug\net6.0\Game.Infrastructure.deps.json
+C:\Users\Serhii_Kashchishyn\source\repos\Game\Game.Infrastructure\bin\Debug\net6.0\Game.Infrastructure.dll
+C:\Users\Serhii_Kashchishyn\source\repos\Game\Game.Infrastructure\bin\Debug\net6.0\ref\Game.Infrastructure.dll
+C:\Users\Serhii_Kashchishyn\source\repos\Game\Game.Infrastructure\bin\Debug\net6.0\Game.Infrastructure.pdb
+C:\Users\Serhii_Kashchishyn\source\repos\Game\Game.Infrastructure\obj\Debug\net6.0\Game.Infrastructure.csproj.AssemblyReference.cache
+C:\Users\Serhii_Kashchishyn\source\repos\Game\Game.Infrastructure\obj\Debug\net6.0\Game.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Serhii_Kashchishyn\source\repos\Game\Game.Infrastructure\obj\Debug\net6.0\Game.Infrastructure.AssemblyInfoInputs.cache
+C:\Users\Serhii_Kashchishyn\source\repos\Game\Game.Infrastructure\obj\Debug\net6.0\Game.Infrastructure.AssemblyInfo.cs
+C:\Users\Serhii_Kashchishyn\source\repos\Game\Game.Infrastructure\obj\Debug\net6.0\Game.Infrastructure.csproj.CoreCompileInputs.cache
+C:\Users\Serhii_Kashchishyn\source\repos\Game\Game.Infrastructure\obj\Debug\net6.0\Game.Infrastructure.dll
+C:\Users\Serhii_Kashchishyn\source\repos\Game\Game.Infrastructure\obj\Debug\net6.0\ref\Game.Infrastructure.dll
+C:\Users\Serhii_Kashchishyn\source\repos\Game\Game.Infrastructure\obj\Debug\net6.0\Game.Infrastructure.pdb
+C:\Users\Serhii_Kashchishyn\source\repos\Game\Game.Infrastructure\bin\Debug\net6.0\Game.RepositoryInterfaces.dll
+C:\Users\Serhii_Kashchishyn\source\repos\Game\Game.Infrastructure\bin\Debug\net6.0\Game.RepositoryInterfaces.pdb
+C:\Users\Serhii_Kashchishyn\source\repos\Game\Game.Infrastructure\obj\Debug\net6.0\Game.Infrastructure.csproj.CopyComplete

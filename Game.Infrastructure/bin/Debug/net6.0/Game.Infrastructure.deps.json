@@ -1,0 +1,36 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v6.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v6.0": {
+      "Game.Infrastructure/1.0.0": {
+        "dependencies": {
+          "Game.RepositoryInterfaces": "1.0.0"
+        },
+        "runtime": {
+          "Game.Infrastructure.dll": {}
+        }
+      },
+      "Game.RepositoryInterfaces/1.0.0": {
+        "runtime": {
+          "Game.RepositoryInterfaces.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Game.Infrastructure/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Game.RepositoryInterfaces/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

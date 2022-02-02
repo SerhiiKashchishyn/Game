@@ -1,0 +1,12 @@
+C:\Users\Serhii_Kashchishyn\source\repos\Game\Game.RepositoryInterfaces\bin\Debug\net6.0\Game.RepositoryInterfaces.deps.json
+C:\Users\Serhii_Kashchishyn\source\repos\Game\Game.RepositoryInterfaces\bin\Debug\net6.0\Game.RepositoryInterfaces.dll
+C:\Users\Serhii_Kashchishyn\source\repos\Game\Game.RepositoryInterfaces\bin\Debug\net6.0\ref\Game.RepositoryInterfaces.dll
+C:\Users\Serhii_Kashchishyn\source\repos\Game\Game.RepositoryInterfaces\bin\Debug\net6.0\Game.RepositoryInterfaces.pdb
+C:\Users\Serhii_Kashchishyn\source\repos\Game\Game.RepositoryInterfaces\obj\Debug\net6.0\Game.RepositoryInterfaces.csproj.AssemblyReference.cache
+C:\Users\Serhii_Kashchishyn\source\repos\Game\Game.RepositoryInterfaces\obj\Debug\net6.0\Game.RepositoryInterfaces.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Serhii_Kashchishyn\source\repos\Game\Game.RepositoryInterfaces\obj\Debug\net6.0\Game.RepositoryInterfaces.AssemblyInfoInputs.cache
+C:\Users\Serhii_Kashchishyn\source\repos\Game\Game.RepositoryInterfaces\obj\Debug\net6.0\Game.RepositoryInterfaces.AssemblyInfo.cs
+C:\Users\Serhii_Kashchishyn\source\repos\Game\Game.RepositoryInterfaces\obj\Debug\net6.0\Game.RepositoryInterfaces.csproj.CoreCompileInputs.cache
+C:\Users\Serhii_Kashchishyn\source\repos\Game\Game.RepositoryInterfaces\obj\Debug\net6.0\Game.RepositoryInterfaces.dll
+C:\Users\Serhii_Kashchishyn\source\repos\Game\Game.RepositoryInterfaces\obj\Debug\net6.0\ref\Game.RepositoryInterfaces.dll
+C:\Users\Serhii_Kashchishyn\source\repos\Game\Game.RepositoryInterfaces\obj\Debug\net6.0\Game.RepositoryInterfaces.pdb
